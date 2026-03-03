@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Gveret+Levin&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swa');
+
+body {
+
+    background-color: rgb(142, 202, 255);
+    border: solid 5px black;
+    margin: 30px;
+    margin: 30px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 33px;
+    border-top: 0px;
+    border-radius: 40px;
+    box-shadow: 0 0 40px rgb(50, 104, 212);
+    padding-top: 30px;
+
+
+}
+
+.caixa {
+    width: 600px;
+    border: 3px solid black;
+    overflow: hidden;
+    white-space: nowrap;
+    padding-right: 6px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 50px;
+    background-image: url(img/atomo.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: left;
+    box-shadow: 0 0 20px rgb(50, 104, 212);
+
+}
+
+
+.texto {
+    margin: 0;
+    display: inline-block;
+    overflow: hidden;
+    white-space: nowrap;
+    width: 50%;
+    animation: escrever 3s steps(10000000000000000000000) forwards;
+    text-align: center;
+    font-family: "inconsolata" monospace;
+    text-shadow: 0 0 2px rgb(50, 104, 212);
+    font-size: 40px;
+}
+
+@keyframes escrever {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 100%;
+    }
+}
+
+p {
+    padding: 7px;
+    text-align: left;
+    font-size: 18px;
+    border-bottom: 5px solid black;
+    margin-right: 35%;
+    border-right: 5px solid black;
+    font-family: "Gveret Levin", cursive;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgb(50, 104, 212);
+}
+
+.ob1 {
+    margin-right: 57%;
+}
+
+h2 {
+    text-align: left;
+    font-family: "Inconsolata", monospace;
+}
+
+
+button:hover {
+    cursor: pointer;
+    color: black;
+    background: rgb(142, 202, 255);
+    transition: all 0.5s ease-in-out;
+    transform: scale(1.1);
+}
+
+button {
+    text-align: center;
+    text-decoration: none;
+    font-size: 50px;
+    font-family: "Inconsolata", monospace;
+    border: solid 2px;
+    border-radius: 1000px;
+    margin-bottom: 15px;
+    padding: 10px;
+    padding-bottom: 15px;
+    color: rgb(142, 202, 255);
+    background: black;
+    box-shadow: 0 0 50px rgb(50, 104, 212);
+}
+
+.an {
+    text-align: center;
+    text-decoration: none;
+    font-size: 50px;
+    font-family: "Inconsolata", monospace;
+    border: solid 2px;
+    border-radius: 1000px;
+    margin-right: 900px;
+    padding: 10px;
+    padding-bottom: 15px;
+    color: rgb(142, 202, 255);
+    background: black;
+}
+
+.xp {
+    margin-right: auto;
+}
+
+::-webkit-scrollbar {
+    background-color: rgb(85, 131, 223);
+    width: 10px;
+    padding: 5px;
+
+
+}
+
+::-webkit-scrollbar-thumb {
+    background-color:
+        black;
+    border: 1px;
+    border-radius: 10000px;
+    padding: 5px;
+    box-shadow: 0 0 2px rgb(50, 104, 212);
+}
+
+p:hover {
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+
+p:hover {
+    color: black;
+    text-shadow: 0 0 1.5px rgb(71, 154, 237);
+    transform: scale(1.07);
+}
+
+.xrl {
+    margin-left: auto;
+}
+
+h2:hover {
+    transition: all 0.8s ease;
+    transform: scale(1.07);
+    text-shadow: 0 0 4px blue;
+}
